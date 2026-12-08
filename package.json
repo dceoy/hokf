@@ -12,8 +12,8 @@
   },
   "devDependencies": {
     "markdownlint-cli2": "0.24.2",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "pagefind": "1.6.0"
   },
   "engines": {
